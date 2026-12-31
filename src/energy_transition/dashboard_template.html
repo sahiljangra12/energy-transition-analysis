@@ -6,7 +6,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://thumb.wikimedia.org" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
-<script src="__PLOTLY__"></script>
+<script src="/energy-transition-analysis/vendor/plotly.min.js"></script><script>Plotly.setPlotConfig({topojsonURL:'/energy-transition-analysis/vendor/topojson/'})</script>
 <style>
 :root{
   --bg:#000; --surface:#0b0b0b; --ink:#f5f5f5; --ink-2:#b4b4b4; --ink-3:#7c7c7c;
@@ -163,6 +163,16 @@ blockquote,q,.quote{hanging-punctuation:first last}
 mark{padding:.06em .22em;margin-inline:-.22em;border-radius:.22em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 :where(a,button,input,select,textarea,summary,[tabindex]):where(:focus-visible){outline:2px solid currentColor;outline-offset:3px}
 </style>
+
+<meta property="og:title" content="Energy Transition Explorer">
+<meta property="og:description" content="Where each country&#x27;s electricity comes from, how it has changed since 2000, and how renewable energy relates to national income.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sahiljangra12.github.io/energy-transition-analysis/">
+<meta property="og:image" content="https://sahillab.com/assets/social/projects/energy-transition.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sahillab.com/assets/social/projects/energy-transition.jpg">
 </head><body>
 
 <header class="topbar" id="topbar"><div class="wrap">
@@ -675,4 +685,4 @@ $('scatter').on('plotly_click', e => { const p = e.points && e.points[0]; if (p 
 $('area').on('plotly_click', e => { const p = e.points && e.points[0]; if (p){ stopMix(); my.value = p.x; const c = MIX.c[csel.value]; drawSankey(c); drawArea(c); } });
 let rw; window.addEventListener('resize', () => { clearTimeout(rw); rw = setTimeout(() => { drawHero(); drawMap(); drawTrend(); drawMovers(); }, 200); });
 </script><script defer src="https://sahiljangra12.github.io/ask/ask.js" data-site="Energy Transition Explorer" data-claude="on"></script>
-</body></html>
+<script src="/energy-transition-analysis/vendor/a11y.js" defer></script><script src="https://sahiljangra12.github.io/assets/lab/lab-bar.js" defer></script></body></html>
